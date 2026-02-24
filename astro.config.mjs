@@ -4,6 +4,10 @@ import starlight from '@astrojs/starlight';
 
 // https://astro.build/config
 export default defineConfig({
+	// UPDATE NEW TWO LINES TO REMOTE GITHUB:
+	site: 'https://ReconnectMaster.github.io',
+  	base: '/astro-markdown',
+	
 	integrations: [
 		starlight({
 			title: 'My Tech Docs',
